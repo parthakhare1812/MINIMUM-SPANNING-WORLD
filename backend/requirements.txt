@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+networkx
+numpy
+websockets
+python-socketio
+groq
+pydantic
+python-dotenv
